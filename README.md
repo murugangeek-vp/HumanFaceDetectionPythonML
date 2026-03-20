@@ -1,0 +1,39 @@
+# Human Face Detection
+
+This project uses OpenCV Haar Cascades to perform realtime human face and eye detection from your camera stream.
+
+## Prerequisites
+
+- Python 3
+- A physical or virtual webcam
+
+## Installation
+
+1. It is recommended to use a virtual environment:
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\activate   # on Windows
+   ```
+2. Install the necessary dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+## Configuration
+
+You can customize the face detection script by editing the `.env` file in the project root:
+
+- `CAMERA_INDEX`: The index of your camera device (default: `0`).
+- `HAAR_FACE_CASCADE`: The filename for the face Haar cascade XML.
+- `HAAR_EYE_CASCADE`: The filename for the eye Haar cascade XML.
+
+## Usage
+
+To start the face detection script, simply run:
+
+```bash
+python facedetection/facedetection.py
+```
+
+- When the camera activates, it will draw **red** rectangles around faces and **white** rectangles around eyes.
+- Press `a` on your keyboard to exit the application properly.
