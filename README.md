@@ -1,12 +1,10 @@
 # Human Face Detection
 
 This project uses OpenCV Haar Cascades face and eye detection pretrained model and to perform realtime human face and eye detection from your camera stream.
-<img width="728" height="554" alt="image" src="https://github.com/user-attachments/assets/6af2c5e3-cbb4-4e26-8fd6-e51fec0d45d2" />
+<img width="1178" height="896" alt="Murugan_geek_faceandeyedetection" src="https://github.com/user-attachments/assets/fccfb75b-8b42-4071-8c71-9929283d5e39" />
 
 <img width="797" height="606" alt="image" src="https://github.com/user-attachments/assets/a4d2742a-3e3b-467d-9ad4-0fbe83ccb9fd" />
-Demo video - 
-
-
+Demo video -
 https://github.com/user-attachments/assets/cca78151-31dd-4c9d-b5d0-33039c884286
 
 
